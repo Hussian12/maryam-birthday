@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>عيد ميلاد سعيد يا مريم 🎂</title>
+  <style>
+    :root { --ink:#463b50; --muted:#766a80; --pink:#f7dce8; --cream:#fffaf7; --lav:#e9e2f8; }
+    * { box-sizing:border-box }
+    body {
+      margin:0; min-height:100vh; padding:28px 16px;
+      font-family: Tahoma, Arial, sans-serif; color:var(--ink);
+      background: radial-gradient(circle at 15% 15%, #fff 0 8%, transparent 30%),
+                  linear-gradient(135deg,#f8e7ee,#eee9fb 55%,#fff5e9);
+      display:flex; align-items:center; justify-content:center;
+    }
+    .card {
+      width:min(720px,100%); background:rgba(255,250,247,.92);
+      border:1px solid rgba(255,255,255,.9); border-radius:28px;
+      padding:clamp(24px,5vw,48px); text-align:center;
+      box-shadow:0 18px 55px rgba(92,70,105,.13);
+    }
+    .stars { letter-spacing:9px; color:#c58aa8; font-size:20px }
+    .cake { font-size:54px; margin:12px 0 }
+    h1 { font-size:clamp(30px,6vw,48px); margin:8px 0 12px; color:#8b5b7b }
+    .intro { color:var(--muted); line-height:2; font-size:17px; margin:0 auto 24px; max-width:560px }
+    .message {
+      background:linear-gradient(135deg,#fff1f5,#f4f0ff);
+      border-radius:20px; padding:24px; text-align:right; line-height:2.15;
+      font-size:17px; margin:24px 0;
+    }
+    .message p { margin:0 0 14px }
+    .message p:last-child { margin:0 }
+    button {
+      border:0; border-radius:999px; padding:14px 24px; cursor:pointer;
+      color:white; background:#a66f91; font-size:16px; font-family:inherit;
+      box-shadow:0 8px 18px rgba(166,111,145,.22);
+    }
+    button:hover { background:#925d7d }
+    #surprise { display:none; margin-top:20px; padding:20px; border:1px dashed #d6a9c1;
+      border-radius:18px; color:#76516d; line-height:2; background:#fffafd }
+    footer { color:#95889a; font-size:13px; margin-top:28px }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="stars">✦ ✧ ✦</div>
+    <div class="cake">🎂</div>
+    <h1>كل عام وأنتِ بخير يا مريم! 💗</h1>
+    <p class="intro">
+      إلى مريم، أوني… اليوم يومچ، وأتمنى يكون بداية سنة مليانة فرح وأيام حلوة.
+    </p>
+
+    <section class="message">
+      <p>بالبداية، كل عام وأنتِ بألف خير، وإن شاء الله تكون سنتچ الجديدة مليانة راحة وفرح ونجاحات، وتتحقق بيها الأشياء اللي تتمنينها.</p>
+      <p>يمكن ما عندي هدية مادية أقدمها إلچ، بس حبيت أسويلچ هالشي البسيط حتى أوصلچ جزء من تقديري وامتناني لوجودچ.</p>
+      <p>وأحب أگولچ إني جداً سعيد بمعرفتچ، وسعيد بالصدفة الحلوة اللي خلت طرقنا تتلاقى. وجود أشخاص لطيفين مثلچ يخلّي الأيام أحلى، وأتمنى تبقين دائماً بخير وبأحسن حال.</p>
+      <p>أتمنى ما تفقدين ابتسامتچ، ولا يمر عليچ يوم إلا وبيه سبب يخليچ تفرحين. تستاهلين كل الأشياء الجميلة، مو بس اليوم، بكل أيام السنة.</p>
+      <p>عيد ميلاد سعيد، وإن شاء الله أشوفچ دائماً ناجحة ومبسوطة ومحققة كل اللي ببالچ. 🌷</p>
+      <p>كل عام وأنتِ بخير يا أوني 🌷<br>— حسين</p>
+    </section>
+
+    <button type="button" onclick="document.getElementById('surprise').style.display='block'; this.textContent='مفاجأة ثانية إلكِ 💗'">
+      اضغطي هنا للمفاجأة
+    </button>
+    <div id="surprise">
+      وأخيراً، شكراً لأنچ صرتِ جزء من أيامي، وشكراً على كل سوالفنا وضحكاتنا واللحظات الحلوة. أتمنى تبقى صداقتنا مليانة احترام وراحة وذكريات جميلة. 💗
+    </div>
+    <footer>إلى مريم (أوني)، بكل الود والاحترام — حسين ✨</footer>
+  </main>
+</body>
+</html>
